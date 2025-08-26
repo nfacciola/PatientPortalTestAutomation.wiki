@@ -8,36 +8,38 @@ Each test case includes ID, title, preconditions, steps, and expected result.
 
 TC ID | Title | Preconditions | Steps | Expected Result
 -- | -- | -- | -- | --
-TC01 | Valid Patient Login | User has valid patient credentials | 1. Go to login page<br>2. Enter patient username/password<br>3. Click Login | Patient Dashboard loads, “Patient Portal” visible
-TC02 | Invalid Login | None | 1. Go to login page<br>2. Enter invalid credentials<br>3. Click Login | Error message “Invalid username or password” shown
-TC03 | Logout | User logged in as patient | 1. Click Logout<br>2. Confirm logout | User redirected to login page
+TC01 | Valid Patient Login | Patient account exists in portal | 1. Navigate to https://demo.openemr.io/openemr/portal<br>2. Enter valid patient username & password<br>3. Click Login | Patient dashboard loads with patient’s name and portal navigation menu
+TC02 | Invalid Login | None | 1. Navigate to portal<br>2. Enter invalid username or password<br>3. Click Login | Error message displayed: “Invalid username or password”
+TC03 | Logout | Patient is logged in | 1. Click Logout button from portal<br>2. Confirm logout | User is redirected to login page
 
-### 2. Role Security
-
-TC ID | Title | Preconditions | Steps | Expected Result
--- | -- | -- | -- | --
-TC04 | Patient Role Security | Valid patient account | 1. Login as patient<br>2. View available menu options | Only patient menus visible (no Admin/Practice menus)
-TC05 | Admin Role Security | Valid admin account | 1. Login as admin<br>2. View available menu options | Admin menus visible (Administration, Users, etc.)
-
-### 3. Patient Profile
+### 2. Demographics
 
 TC ID | Title | Preconditions | Steps | Expected Result
 -- | -- | -- | -- | --
-TC06 | Profile Demographics – Presence | Valid patient account | 1. Login as patient<br>2. Navigate to “My Profile”<br>3. Open demographics section | Fields (Name, DOB, Phone, Address) are not empty
-TC07 | Profile Demographics – DOB Format | Valid patient account | 1. Login as patient<br>2. Navigate to “My Profile”<br>3. Inspect DOB field | DOB displayed in MM/DD/YYYY format
-TC08 | Profile Demographics – Phone Format | Valid patient account | 1. Login as patient<br>2. Navigate to “My Profile”<br>3. Inspect Phone field | Phone displayed as (XXX) XXX-XXXX
+TC04 | Demographics Presence | Patient logged in | 1. Login as patient<br>2. Navigate to Profile / Demographics section | Fields like Name, DOB, Phone, Address are visible and not empty
+TC05 | DOB Format | Patient logged in | 1. Login as patient<br>2. Navigate to Profile<br>3. Check Date of Birth field | DOB displayed in MM/DD/YYYY format
+TC06 | Phone Format | Patient logged in | 1. Login as patient<br>2. Navigate to Profile<br>3. Check Phone Number field | Phone number formatted as (XXX) XXX-XXXX
 
-### 4. Appointments
+### 3. Appointments
 
 TC ID | Title | Preconditions | Steps | Expected Result
 -- | -- | -- | -- | --
-TC09 | Book Appointment | Valid patient account | 1. Login as patient<br>2. Go to Appointments<br>3. Select provider/date<br>4. Confirm booking | Success message shown
-TC10 | Appointment Appears in List | Appointment booked | 1. Login as patient<br>2. Go to “Upcoming Appointments” | Newly booked appointment visible
-TC11 | Cancel Appointment | Appointment booked | 1. Login as patient<br>2. Go to “Upcoming Appointments”<br>3. Cancel appointment | Appointment removed from list
+TC07 | Request Appointment | Patient logged in | 1. Login as patient<br>2. Go to Appointments<br>3. Select provider/date/time<br>4. Submit request | Confirmation message shown
+TC08 | Appointment Appears in List | Appointment previously requested | 1. Login as patient<br>2. Go to Upcoming Appointments | Newly requested appointment appears in list
+TC09 | Cancel Appointment | Appointment exists in upcoming list | 1. Login as patient<br>2. Go to Upcoming Appointments<br>3. Cancel appointment | Appointment is removed from the list
+
+
+### 4. Messaging
+
+TC ID | Title | Preconditions | Steps | Expected Result
+-- | -- | -- | -- | --
+TC10 | Messaging – Send Message | Patient logged in | 1. Login as patient<br>2. Navigate to Messages<br>3. Compose and send message | Confirmation that message was sent
+TC11 | Messaging – View Messages | Patient has messages | 1. Login as patient<br>2. Navigate to Messages | Inbox displays list of messages
+
 
 ### 5. HIPAA / Negative Security
 
 TC ID | Title | Preconditions | Steps | Expected Result
 -- | -- | -- | -- | --
-TC12 | HIPAA Negative – Cross Patient Access | Two demo patients exist | 1. Login as Patient A<br>2. Manually change URL to Patient B’s ID | Access denied or redirect to error/login page
-TC13 | HIPAA Negative – Admin Page Access | Logged in as patient | 1. Login as patient<br>2. Try accessing /interface/main/tabs/main.php | Permission denied or redirect to login
+TC12 | HIPAA Negative – Cross Patient Access | Two demo patients exist | 1. Login as Patient A<br>2. Manually change URL/query string to Patient B’s ID | Access denied or redirect to error/login page
+TC13 | HIPAA Negative – Admin Page Access | Patient logged in | 1. Login as patient<br>2. Try accessing staff/admin page (e.g. /interface/login/login.php) | Permission denied or redirect to login page
