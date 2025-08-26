@@ -1,5 +1,5 @@
 # OpenEMR Patient Portal Test Plan
-- This document outlines the manual test cases for validating the functionality, security, and data integrity of the [OpenEMR Patient Portal demo site.](https://demo.openemr.io/openemr/interface/login/login.php?site=default)
+- This document outlines the manual test cases for validating the functionality, security, and data integrity of the [OpenEMR Patient Portal demo site.](https://demo.openemr.io/openemr/portal)
 The plan covers authentication, role-based security, patient profile integrity, appointments, and HIPAA-style negative security tests.
 Each test case includes ID, title, preconditions, steps, and expected result.
 
