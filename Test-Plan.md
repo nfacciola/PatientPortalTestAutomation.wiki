@@ -12,7 +12,7 @@ TC01 | Valid Patient Login | Patient account exists in portal | 1. Navigate to h
 TC02 | Invalid Login | None | 1. Navigate to portal<br>2. Enter invalid username or password<br>3. Click Login | Error message displayed: “Invalid username or password”
 TC03 | Logout | Patient is logged in | 1. Click Logout button from portal<br>2. Confirm logout | User is redirected to login page
 
-### 2. Demographics
+### 2. Profile
 
 TC ID | Title | Preconditions | Steps | Expected Result
 -- | -- | -- | -- | --
