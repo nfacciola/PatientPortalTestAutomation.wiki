@@ -17,7 +17,7 @@ TC03 | Logout | Patient is logged in | 1. Click Logout button from portal<br>2. 
 TC ID | Title | Preconditions | Steps | Expected Result
 -- | -- | -- | -- | --
 TC04 | Demographics Presence | Patient logged in | 1. Login as patient<br>2. Navigate to Profile / Demographics section | Fields like Name, DOB, Phone, Address are visible and not empty
-TC05 | DOB Format | Patient logged in | 1. Login as patient<br>2. Navigate to Profile<br>3. Check Date of Birth field | DOB displayed in MM/DD/YYYY format
+TC05 | DOB Format | Patient logged in | 1. Login as patient<br>2. Navigate to Profile<br>3. Check Date of Birth field | DOB displayed in YYYY-MM-DD format
 TC06 | Phone Format | Patient logged in | 1. Login as patient<br>2. Navigate to Profile<br>3. Check Phone Number field | Phone number formatted as (XXX) XXX-XXXX
 
 ### 3. Appointments
