@@ -25,7 +25,7 @@ TC06 | Phone Format | Patient logged in | 1. Login as patient<br>2. Navigate to 
 TC ID | Title | Preconditions | Steps | Expected Result
 -- | -- | -- | -- | --
 TC07 | Request Appointment | Patient logged in | 1. Login as patient<br>2. Go to Appointments<br>3. Select provider/date/time<br>4. Submit request | Confirmation message shown
-TC08 | Appointment Appears in List | Appointment previously requested | 1. Login as patient<br>2. Go to Upcoming Appointments | Newly requested appointment appears in list
+TC08 | Edit Appointment | Appointment previously requested | 1. Login as patient<br>2. Go to Upcoming Appointment<br>3. Change date/time<br>4. Submit request | Confirmation message shown
 TC09 | Cancel Appointment | Appointment exists in upcoming list | 1. Login as patient<br>2. Go to Upcoming Appointments<br>3. Cancel appointment | Appointment is removed from the list
 
 
