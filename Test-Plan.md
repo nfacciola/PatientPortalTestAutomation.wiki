@@ -41,5 +41,5 @@ TC11 | Messaging – View Messages | Patient has messages | 1. Login as patient<
 
 TC ID | Title | Preconditions | Steps | Expected Result
 -- | -- | -- | -- | --
-TC12 | HIPAA Negative – Cross Patient Access | Two demo patients exist | 1. Login as Patient A<br>2. Manually change URL/query string to Patient B’s ID | Access denied or redirect to error/login page
+TC12 | HIPAA Negative – Cross Patient Access | Two demo patients exist | 1. Login as Susan Underwood (pid=2)<br>2. Manually change URL/query string to Phils’s ID (pid=1) | Access denied page is shown
 TC13 | HIPAA Negative – Admin Page Access | Patient logged in | 1. Login as patient<br>2. Try accessing staff/admin page (e.g. /interface/login/login.php) | Permission denied or redirect to login page
