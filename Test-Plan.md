@@ -42,4 +42,4 @@ TC11 | Messaging – View Messages | Patient has messages | 1. Login as patient<
 TC ID | Title | Preconditions | Steps | Expected Result
 -- | -- | -- | -- | --
 TC12 | HIPAA Negative – Cross Patient Access | Two demo patients exist | 1. Login as Susan Underwood (pid=2)<br>2. Manually change URL/query string to Phils’s ID (pid=1) | Access denied page is shown
-TC13 | HIPAA Negative – Admin Page Access | Patient logged in | 1. Login as patient<br>2. Try accessing staff/admin page (e.g. /interface/login/login.php) | Permission denied or redirect to login page
+TC13 | HIPAA Negative – Admin Page Access | Patient logged in | 1. Login as patient<br>2. Try accessing staff/admin page (e.g. [/interface/login/login.php](https://demo.openemr.io/openemr/interface/main/tabs/main.php?token_main=ppZSxIKA6mKdq4cDl9HyY5tw9PJepXjxFEv0MHUT)) | redirect to login page [https://demo.openemr.io/openemr/interface/login/login.php?site=default]
