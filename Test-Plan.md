@@ -33,7 +33,7 @@ TC09 | Cancel Appointment | Appointment exists in upcoming list | 1. Login as pa
 
 TC ID | Title | Preconditions | Steps | Expected Result
 -- | -- | -- | -- | --
-TC10 | Messaging – Send Message | Patient logged in | 1. Login as patient<br>2. Navigate to Messages<br>3. Compose and send message | Confirmation that message was sent
+TC10 | Messaging – Send Message | Patient logged in | 1. Login as patient<br>2. Navigate to Messages<br>3. Compose and send message | Count of messages sent increments by 1
 TC11 | Messaging – View Messages | Patient has messages | 1. Login as patient<br>2. Navigate to Messages | Inbox displays list of messages
 
 
